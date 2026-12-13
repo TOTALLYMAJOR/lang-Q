@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langgraph-cpq-pricing-agent"
+version = "0.1.0"
+description = "LangGraph CPQ pricing-guidance agent: multi-step tool calling, retrieval-grounded rule citations, human-in-the-loop discount approval via interrupt/checkpointing, evals, and per-run cost tracing."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+    "langgraph==1.2.25",
+    "langgraph-checkpoint-sqlite==3.2.0",
+    "langchain-core==1.9.4",
+    "langchain-openai==1.8.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+agent = ["catalog.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,4 @@
+langgraph==1.2.25
+langgraph-checkpoint-sqlite==3.2.0
+langchain-core==1.9.4
+langchain-openai==1.8.9
